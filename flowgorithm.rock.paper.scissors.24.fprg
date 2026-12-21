@@ -1,12 +1,12 @@
 <?xml version="1.0"?>
 <flowgorithm fileversion="4.2">
     <attributes>
-        <attribute name="name" value="rock.paper.scissors.24"/>
-        <attribute name="authors" value="User"/>
+        <attribute name="name" value="flowgorithm.rock.paper.scissors.24"/>
+        <attribute name="authors" value="Baxromov-Daler"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-16 10:24:42 PM"/>
-        <attribute name="created" value="VXNlcjtERVNLVE9QLU5LVTlISU07MjAyNi0xMi0xNjswOTo1MDo0NCBQTTsyODAx"/>
-        <attribute name="edited" value="VXNlcjtERVNLVE9QLU5LVTlISU07MjAyNi0xMi0xNjsxMDoyNDo0MiBQTTsxOzI5MDA="/>
+        <attribute name="saved" value="2026-12-21 02:04:22 "/>
+        <attribute name="created" value="QmF4cm9tb3YtRGFsZXI7UEMtMDk7MjAyNi0xMi0yMTsiMDI6MDQ6MTMgIjsyODU3"/>
+        <attribute name="edited" value="QmF4cm9tb3YtRGFsZXI7UEMtMDk7MjAyNi0xMi0yMTsiMDI6MDQ6MjIgIjsxOzI5NjU="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
